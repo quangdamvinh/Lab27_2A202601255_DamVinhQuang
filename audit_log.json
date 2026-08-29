@@ -1,0 +1,67 @@
+[
+  {
+    "timestamp": "2026-08-29T08:28:59.856595+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "send_email",
+    "confidence": 0.92,
+    "reviewer_id": "operator_01",
+    "decision": "auto_execute"
+  },
+  {
+    "timestamp": "2026-08-29T08:29:10.509225+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.96,
+    "reviewer_id": "operator_01",
+    "decision": "approve"
+  },
+  {
+    "timestamp": "2026-08-29T08:29:18.354140+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "send_email",
+    "confidence": 0.82,
+    "reviewer_id": "operator_01",
+    "decision": "reject"
+  },
+  {
+    "timestamp": "2026-08-29T08:29:40.049089+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "send_email",
+    "confidence": 0.82,
+    "reviewer_id": "operator_01",
+    "decision": "edit"
+  },
+  {
+    "timestamp": "2026-08-29T08:47:09.413465+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.96,
+    "reviewer_id": "operator_01",
+    "decision": "approve"
+  },
+  {
+    "timestamp": "2026-08-29T10:06:41.781850+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "send_email",
+    "confidence": 0.88,
+    "reviewer_id": "system",
+    "decision": "auto_execute"
+  },
+  {
+    "timestamp": "2026-08-29T10:15:14.503317+00:00",
+    "agent_id": "churn-risk-agent",
+    "action": "increase_credit_limit",
+    "confidence": 0.9,
+    "reviewer_id": "operator_01",
+    "decision": "approve"
+  },
+  {
+    "timestamp": "2026-08-29T10:20:33.726454+00:00",
+    "customer_id": "CUST005",
+    "agent_id": "churn-risk-agent",
+    "action": "retention_call",
+    "confidence": 0.9,
+    "reviewer_id": "operator_01",
+    "decision": "edit"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "customer_id": "CUST001",
+    "toi": 85000000,
+    "churn_probability": 0.25,
+    "account_age_months": 48,
+    "transaction_frequency": 32,
+    "credit_utilization": 0.35,
+    "support_tickets": 1
+  },
+  {
+    "customer_id": "CUST002",
+    "toi": 30000000,
+    "churn_probability": 0.82,
+    "account_age_months": 14,
+    "transaction_frequency": 8,
+    "credit_utilization": 0.88,
+    "support_tickets": 7
+  },
+  {
+    "customer_id": "CUST003",
+    "toi": 50000000,
+    "churn_probability": 0.55,
+    "account_age_months": 30,
+    "transaction_frequency": 18,
+    "credit_utilization": 0.62,
+    "support_tickets": 3
+  },
+  {
+    "customer_id": "CUST004",
+    "toi": 120000000,
+    "churn_probability": 0.18,
+    "account_age_months": 72,
+    "transaction_frequency": 45,
+    "credit_utilization": 0.28,
+    "support_tickets": 0
+  },
+  {
+    "customer_id": "CUST005",
+    "toi": 42000000,
+    "churn_probability": 0.76,
+    "account_age_months": 9,
+    "transaction_frequency": 6,
+    "credit_utilization": 0.91,
+    "support_tickets": 8
+  },
+  {
+    "customer_id": "CUST006",
+    "toi": 68000000,
+    "churn_probability": 0.34,
+    "account_age_months": 40,
+    "transaction_frequency": 27,
+    "credit_utilization": 0.41,
+    "support_tickets": 2
+  },
+  {
+    "customer_id": "CUST007",
+    "toi": 38000000,
+    "churn_probability": 0.63,
+    "account_age_months": 20,
+    "transaction_frequency": 12,
+    "credit_utilization": 0.73,
+    "support_tickets": 5
+  },
+  {
+    "customer_id": "CUST008",
+    "toi": 95000000,
+    "churn_probability": 0.29,
+    "account_age_months": 55,
+    "transaction_frequency": 38,
+    "credit_utilization": 0.33,
+    "support_tickets": 1
+  },
+  {
+    "customer_id": "CUST009",
+    "toi": 27000000,
+    "churn_probability": 0.71,
+    "account_age_months": 11,
+    "transaction_frequency": 7,
+    "credit_utilization": 0.86,
+    "support_tickets": 6
+  },
+  {
+    "customer_id": "CUST010",
+    "toi": 73000000,
+    "churn_probability": 0.47,
+    "account_age_months": 36,
+    "transaction_frequency": 21,
+    "credit_utilization": 0.58,
+    "support_tickets": 4
+  },
+  {
+    "customer_id": "CUST011",
+    "toi": 110000000,
+    "churn_probability": 0.22,
+    "account_age_months": 64,
+    "transaction_frequency": 41,
+    "credit_utilization": 0.31,
+    "support_tickets": 0
+  },
+  {
+    "customer_id": "CUST012",
+    "toi": 46000000,
+    "churn_probability": 0.68,
+    "account_age_months": 18,
+    "transaction_frequency": 10,
+    "credit_utilization": 0.79,
+    "support_tickets": 6
+  },
+  {
+    "customer_id": "CUST013",
+    "toi": 58000000,
+    "churn_probability": 0.39,
+    "account_age_months": 27,
+    "transaction_frequency": 24,
+    "credit_utilization": 0.46,
+    "support_tickets": 2
+  },
+  {
+    "customer_id": "CUST014",
+    "toi": 88000000,
+    "churn_probability": 0.52,
+    "account_age_months": 43,
+    "transaction_frequency": 16,
+    "credit_utilization": 0.67,
+    "support_tickets": 5
+  },
+  {
+    "customer_id": "CUST015",
+    "toi": 35000000,
+    "churn_probability": 0.79,
+    "account_age_months": 7,
+    "transaction_frequency": 5,
+    "credit_utilization": 0.94,
+    "support_tickets": 9
+  },
+  {
+    "customer_id": "CUST016",
+    "toi": 79000000,
+    "churn_probability": 0.31,
+    "account_age_months": 51,
+    "transaction_frequency": 34,
+    "credit_utilization": 0.37,
+    "support_tickets": 1
+  },
+  {
+    "customer_id": "CUST017",
+    "toi": 52000000,
+    "churn_probability": 0.58,
+    "account_age_months": 25,
+    "transaction_frequency": 14,
+    "credit_utilization": 0.69,
+    "support_tickets": 4
+  },
+  {
+    "customer_id": "CUST018",
+    "toi": 102000000,
+    "churn_probability": 0.16,
+    "account_age_months": 80,
+    "transaction_frequency": 47,
+    "credit_utilization": 0.24,
+    "support_tickets": 0
+  },
+  {
+    "customer_id": "CUST019",
+    "toi": 41000000,
+    "churn_probability": 0.74,
+    "account_age_months": 13,
+    "transaction_frequency": 9,
+    "credit_utilization": 0.84,
+    "support_tickets": 7
+  },
+  {
+    "customer_id": "CUST020",
+    "toi": 65000000,
+    "churn_probability": 0.44,
+    "account_age_months": 33,
+    "transaction_frequency": 20,
+    "credit_utilization": 0.55,
+    "support_tickets": 3
+  }
+]
